@@ -6,8 +6,8 @@
       "category": "TV Series",
       "meta": "Season 1  |  2026",
       "genres": ["Drama"],
-      "poster": "https://drive.google.com/uc?export=view&id=YOUR_POSTER_FILE_ID",
-      "backdrop": "https://drive.google.com/uc?export=view&id=YOUR_BACKDROP_FILE_ID",
+      "poster": "https://drive.google.com/uc?export=view&id=1pBXUQAen208jaBRfjhFJZaIQYjySdqGD",
+      "backdrop": "https://drive.google.com/uc?export=view&id=1pBXUQAen208jaBRfjhFJZaIQYjySdqGD",
       "synopsis": "Add your synopsis here.",
       "hidden": false,
       "seasons": [
@@ -16,7 +16,7 @@
           "episodes": [
             {
               "title": "Episode 1",
-              "thumb": "https://drive.google.com/uc?export=view&id=YOUR_EPISODE_THUMB_ID",
+              "thumb": "https://drive.google.com/uc?export=view&id=1pBXUQAen208jaBRfjhFJZaIQYjySdqGD",
               "url": "https://player.abyssplayer.com/gEN5NSwhm"
             }
           ]
